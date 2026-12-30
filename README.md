@@ -25,11 +25,11 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 
 ### 📊 GitHub Analytics
 
-![Kean's GitHub Stats](https://vercel.app)
+<p align="center">
+  <img src="https://vercel.app" alt="k-hevy's GitHub Stats" height="175" />
+  <img src="https://vercel.app" alt="k-hevy's Top Languages" height="175" />
+</p>
 
-![Top Languages](https://vercel.app)
-
-![GitHub Streak](https://demolab.com)
 
 ---
 
