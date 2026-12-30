@@ -9,7 +9,7 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 - 🎯 **Current Goal:** Gaining hands-on experience, building portfolio-ready projects, and preparing for future software engineering / developer roles
 - 💻 **What I Build:** Web applications, object-oriented software systems, and 2D/3D games in **Godot**
 - 🤝 **Open To:** Internships, collaborative projects, hackathons, and game jams
-- 🏆 **Credentials:** Earned certifications in networking and cloud/AI workflows — view my [Certifications & Awards](https://github.com) repository
+- 🏆 **Credentials:** Earned certifications in networking and cloud/AI workflows — view my [Certifications & Awards](https://github.com/k-hevy/Certifications-and-Awards) repository
 
 ---
 
@@ -34,13 +34,12 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 ---
 
 ### 🎮 Featured Projects & Experience
-* **[Eleven Ball](https://itch.io)** – *Pool and Pinballs Cranked to 11! A playable browser action game published on itch.io, built to sharpen game mechanics, physics, and polish.*
-* **[Certifications & Awards](https://github.com)** – *An organized collection of my verified technical certificates, including Cisco Networking Academy and Salesforce Agentblazer credentials.*
+* **[Eleven Ball]([https://itch.io](https://k-hevy.itch.io/eleven-ball))** – *Pool and Pinballs Cranked to 11! A playable browser action game published on itch.io, built to sharpen game mechanics, physics, and polish.*
+* **[Certifications & Awards](https://github.com/k-hevy/Certifications-and-Awards)** – *An organized collection of my verified technical certificates, including Cisco Networking Academy and Salesforce Agentblazer credentials.*
 
 ---
 
 ### 📫 Connect With Me
-- **GitHub:** [@k-hevy](https://github.com)
-- **itch.io:** [k-hevy.itch.io](https://itch.io)
-- **LinkedIn:** [Kean Danganan](https://linkedin.com)
+- **itch.io:** [k-hevy.itch.io](https://k-hevy.itch.io/)
+- **LinkedIn:** [Kean Danganan](https://www.linkedin.com/in/kean-danganan-534163426/)
 - **Email:** keandanganan5@gmail.com
