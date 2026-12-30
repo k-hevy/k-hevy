@@ -5,11 +5,11 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 ---
 
 ### 🚀 About Me
-- 🎓 **Education:** Bachelor of Science in Information Technology at Bulacan State University (BSU)
-- 🎯 **Current Goal:** Gaining hands-on experience, building portfolio-ready projects, and preparing for future software engineering / developer roles
-- 💻 **What I Build:** Web applications, object-oriented software systems, and 2D/3D games in **Godot**
-- 🤝 **Open To:** Internships, collaborative projects, hackathons, and game jams
-- 🏆 **Credentials:** Earned certifications in networking and cloud/AI workflows — view my [Certifications & Awards](https://github.com/k-hevy/Certifications-and-Awards) repository
+- **Education:** A 2nd year Bachelor of Science in Information Technology (BSIT) at Bulacan State University (BSU)
+- **Current Goal:** Gaining hands-on experience, building portfolio-ready projects, and preparing for future software engineering / developer roles
+- **What I Build:** Web applications, object-oriented software systems, and 2D/3D games in **Godot**
+- **Open To:** Internships, collaborative projects, hackathons, and game jams
+- **Credentials:** Earned certifications in networking and cloud/AI workflows — view my [Certifications & Awards](https://github.com/k-hevy/Certifications-and-Awards) repository
 
 ---
 
@@ -34,7 +34,7 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 ---
 
 ### 🎮 Featured Projects & Experience
-* **[Eleven Ball]([https://itch.io](https://k-hevy.itch.io/eleven-ball))** – *Pool and Pinballs Cranked to 11! A playable browser action game published on itch.io, built to sharpen game mechanics, physics, and polish.*
+* **[Eleven Ball](https://k-hevy.itch.io/eleven-ball)** – *Pool and Pinballs Cranked to 11! A playable browser action game published on itch.io, built to sharpen game mechanics, physics, and polish.*
 * **[Certifications & Awards](https://github.com/k-hevy/Certifications-and-Awards)** – *An organized collection of my verified technical certificates, including Cisco Networking Academy and Salesforce Agentblazer credentials.*
 
 ---
