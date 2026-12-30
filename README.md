@@ -23,7 +23,7 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 
 ---
 
-### 📊 GitHub Analytics
+### Recent Activity
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=k-hevy&show_icons=true&theme=tokyonight" alt="k-hevy's GitHub Stats" width="48%" height="185" />
@@ -31,7 +31,7 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 </p>
 
 <p align="center">
-  <img src="(https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=k-hevy&theme=tokyo-night&hide_border=true)" alt="k-hevy's Activity Graph" width="97%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=k-hevy&theme=tokyo-night&hide_border=true" alt="k-hevy's Activity Graph" width="97%" />
 </p>
 
 
