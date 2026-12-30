@@ -26,8 +26,8 @@ I'm a 20-year-old BSIT student at **Bulacan State University (BSU)** focused on 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=k-hevy&show_icons=true&theme=tokyonight" alt="k-hevy's GitHub Stats" height="175" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=k-hevy&layout=compact&theme=tokyonight" alt="k-hevy's Top Languages" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api?username=k-hevy&show_icons=true&theme=tokyonight" alt="k-hevy's GitHub Stats" height="175" width="48%/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=k-hevy&layout=compact&theme=tokyonight" alt="k-hevy's Top Languages" height="175" width="48%/>
 </p>
 
 
